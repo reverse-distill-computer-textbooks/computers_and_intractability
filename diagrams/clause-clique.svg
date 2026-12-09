@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 285" role="img" aria-labelledby="title desc">
+<title id="title">Clause groups and a selected clique</title>
+<desc id="desc">For (a or not b) and (not a or c) and (b or c), the graph contains a clique picking a, c, and c. Only the selected edges are drawn.</desc>
+<rect width="590" height="285" rx="14" fill="#f0f6fb"/>
+<g fill="white" stroke="#8295ae" stroke-width="1.5">
+<rect x="20" y="54" width="150" height="160" rx="10"/>
+<rect x="220" y="54" width="150" height="160" rx="10"/>
+<rect x="420" y="54" width="150" height="160" rx="10"/>
+</g>
+<path d="M95 110 L295 182 L495 182 Z" fill="none" stroke="#1c5975" stroke-width="4"/>
+<g stroke="#426684" fill="white" stroke-width="2">
+<circle cx="95" cy="182" r="19"/><circle cx="295" cy="110" r="19"/><circle cx="495" cy="110" r="19"/>
+</g>
+<g stroke="#195672" fill="#cfeaf5" stroke-width="3">
+<circle cx="95" cy="110" r="19"/><circle cx="295" cy="182" r="19"/><circle cx="495" cy="182" r="19"/>
+</g>
+<g fill="#15354f" font-family="system-ui,sans-serif" font-size="17" text-anchor="middle">
+<text x="95" y="36">(a ∨ ¬b)</text><text x="295" y="36">(¬a ∨ c)</text><text x="495" y="36">(b ∨ c)</text>
+<text x="95" y="116">a</text><text x="95" y="188">¬b</text><text x="295" y="116">¬a</text><text x="295" y="188">c</text><text x="495" y="116">b</text><text x="495" y="188">c</text>
+<text x="295" y="258">Only the selected clique edges are shown.</text>
+</g>
+</svg>

@@ -1,0 +1,47 @@
+[
+  {
+    "file": "chapters/00.md",
+    "title": "Start here · Argue about difficulty without guessing",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · Measuring the cost of computation",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · How the completeness framework works",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · Building proofs by reduction",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Locating the source of hardness",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Hard problems beyond NP membership",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Working with computational limits",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · Beyond the standard decision classes",
+    "part": "Chapters"
+  },
+  {
+    "file": "chapters/a.md",
+    "title": "A · A map of hard problem families",
+    "part": "Appendix"
+  }
+]
